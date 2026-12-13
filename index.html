@@ -5,128 +5,129 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Karan Patel | Cybersecurity and Network Operations</title>
     <meta name="description" content="Karan Patel: MSc Cybersecurity graduate with network security, SOC and IT support experience.">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛡️</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
   </head>
   <body>
     <nav>
-      <span class="logo">Karan Patel</span>
+      <a class="logo" href="#top">KP<span>.</span></a>
       <div class="links">
         <a href="#about">About</a>
         <a href="#experience">Experience</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
         <a href="#contact">Contact</a>
-        <button id="theme-btn" aria-label="Toggle dark mode">Dark mode</button>
+        <button id="theme-btn" aria-label="Toggle light and dark theme">Theme</button>
       </div>
     </nav>
 
-    <header class="hero">
-      <h1>Karan Patel</h1>
-      <p>Cybersecurity | Network Operations | IT Support</p>
-      <p class="sub">MSc Cybersecurity, University of East Anglia. Open to SOC, Network Operations, Junior Network Engineer and IT Support roles in the UK.</p>
-      <a class="btn" href="#contact">Get in touch</a>
+    <header class="hero" id="top">
+      <div class="hero-text">
+        <p class="eyebrow">Cybersecurity | Network Operations | IT Support</p>
+        <h1>Hi, I'm <span class="gradient">Karan Patel</span></h1>
+        <p class="lead">MSc Cybersecurity graduate with hands-on experience securing and supporting enterprise networks. Open to SOC, Network Operations, Junior Network Engineer and IT Support roles in the UK.</p>
+        <div class="hero-buttons">
+          <a class="btn primary" href="#projects">View my projects</a>
+          <a class="btn ghost" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <div class="ring">
+          <img src="photo.jpg" alt="Portrait of Karan Patel">
+        </div>
+      </div>
     </header>
 
+    <section class="stats reveal">
+      <div class="stat"><strong>40,000+</strong><span>devices supported</span></div>
+      <div class="stat"><strong>33%</strong><span>better resolution efficiency</span></div>
+      <div class="stat"><strong>15%</strong><span>faster incident response</span></div>
+      <div class="stat"><strong>MSc</strong><span>Cybersecurity, UEA</span></div>
+    </section>
+
     <main>
-      <section id="about">
+      <section id="about" class="reveal">
         <h2>About me</h2>
         <p>I'm an IT, cybersecurity and network operations professional with a Master's in Cybersecurity from the University of East Anglia and hands-on experience keeping enterprise networks running securely.</p>
         <p>As a Network Security Engineer I supported an environment of 40,000+ connected devices, working with Cisco routing and switching, firewalls, VPNs and IDS/IPS, and handling security monitoring and incident response. Before that I worked in IT support, helping users with hardware, software and connectivity issues.</p>
-        <p>I'm now building lab skills in AWS and Azure networking and learning Python, PowerShell and Bash to automate repetitive work. Security Operations, network engineering and cloud security are where my interest lies.</p>
+        <p>I'm now building lab skills in AWS and Azure networking and learning Python, PowerShell and Bash to automate repetitive work.</p>
       </section>
 
-      <section id="experience">
+      <section id="experience" class="reveal">
         <h2>Experience</h2>
-
-        <div class="item">
-          <h3>Network Security Engineer</h3>
-          <p class="company">Vinay Enterprises, Ahmedabad, India</p>
-          <p class="date">June 2022 to August 2023</p>
-          <ul>
-            <li>Supported 2nd-line network and security operations across an enterprise estate of 40,000+ connected devices.</li>
-            <li>Configured and maintained Cisco routers, Catalyst and Nexus switches, and ASA firewalls.</li>
-            <li>Diagnosed and resolved TCP/IP, VLAN, BGP, OSPF and MPLS issues using structured root-cause analysis.</li>
-            <li>Monitored network and security activity with Splunk, Cisco Prime and NetFlow, escalating anomalies.</li>
-            <li>Managed vulnerability assessments, VPN connectivity and incident resolution through ServiceNow.</li>
-          </ul>
-        </div>
-
-        <div class="item">
-          <h3>IT Support Specialist</h3>
-          <p class="company">MicroHard IT Solutions Pvt. Ltd., Navsari, India</p>
-          <p class="date">March 2021 to February 2022</p>
-          <ul>
-            <li>Gave technical and network support to 50+ users, resolving hardware, software and connectivity issues.</li>
-            <li>Supported workstations, network devices and day-to-day infrastructure, escalating complex incidents.</li>
-            <li>Improved monitoring and troubleshooting processes, cutting incident response times by 15% and improving resolution efficiency by 33%.</li>
-            <li>Supported network upgrades and preventative maintenance, improving data transfer performance by 30%.</li>
-          </ul>
+        <div class="timeline">
+          <div class="t-item">
+            <p class="date">June 2022 to August 2023</p>
+            <h3>Network Security Engineer</h3>
+            <p class="company">Vinay Enterprises, Ahmedabad, India</p>
+            <ul>
+              <li>Supported 2nd-line network and security operations across an estate of 40,000+ connected devices.</li>
+              <li>Configured and maintained Cisco routers, Catalyst and Nexus switches, and ASA firewalls.</li>
+              <li>Diagnosed and resolved TCP/IP, VLAN, BGP, OSPF and MPLS issues using structured root-cause analysis.</li>
+              <li>Monitored activity with Splunk, Cisco Prime and NetFlow, escalating anomalies.</li>
+              <li>Managed vulnerability assessments, VPN connectivity and incident resolution through ServiceNow.</li>
+            </ul>
+          </div>
+          <div class="t-item">
+            <p class="date">March 2021 to February 2022</p>
+            <h3>IT Support Specialist</h3>
+            <p class="company">MicroHard IT Solutions Pvt. Ltd., Navsari, India</p>
+            <ul>
+              <li>Gave technical and network support to 50+ users across hardware, software and connectivity issues.</li>
+              <li>Supported workstations, network devices and daily infrastructure, escalating complex incidents.</li>
+              <li>Improved monitoring and troubleshooting, cutting incident response times by 15% and improving resolution efficiency by 33%.</li>
+              <li>Supported network upgrades and preventative maintenance, improving data transfer performance by 30%.</li>
+            </ul>
+          </div>
         </div>
       </section>
 
-      <section id="education">
+      <section id="education" class="reveal">
         <h2>Education</h2>
-        <div class="item">
-          <h3>MSc Cyber Security</h3>
-          <p class="company">University of East Anglia</p>
-          <p class="date">2023 to September 2024</p>
-        </div>
-        <div class="item">
-          <h3>Bachelor's degree, Information Technology</h3>
-          <p class="company">Shri Sadvidhya Mandal Institute of Technology, Bharuch</p>
-          <p class="date">July 2016 to December 2020</p>
+        <div class="cards two">
+          <article class="card">
+            <h3>MSc Cyber Security</h3>
+            <p>University of East Anglia</p>
+            <p class="date">2023 to September 2024</p>
+          </article>
+          <article class="card">
+            <h3>BTech Information Technology</h3>
+            <p>Shri Sadvidhya Mandal Institute of Technology, Bharuch</p>
+            <p class="date">July 2016 to December 2020</p>
+          </article>
         </div>
       </section>
 
-      <section id="skills">
+      <section id="skills" class="reveal">
         <h2>Skills</h2>
-        <h3>Networking</h3>
-        <ul class="skill-list">
-          <li>Cisco routing and switching</li>
-          <li>TCP/IP</li>
-          <li>VLAN</li>
-          <li>BGP</li>
-          <li>OSPF</li>
-          <li>MPLS</li>
-          <li>Network troubleshooting</li>
+        <h3 class="sub">Networking</h3>
+        <ul class="chips">
+          <li>Cisco routing and switching</li><li>TCP/IP</li><li>VLAN</li><li>BGP</li><li>OSPF</li><li>MPLS</li><li>Network troubleshooting</li>
         </ul>
-        <h3>Security</h3>
-        <ul class="skill-list">
-          <li>Firewalls</li>
-          <li>VPN</li>
-          <li>IDS/IPS</li>
-          <li>Vulnerability assessment</li>
-          <li>Incident response</li>
-          <li>Endpoint security</li>
+        <h3 class="sub">Security</h3>
+        <ul class="chips">
+          <li>Firewalls</li><li>VPN</li><li>IDS/IPS</li><li>Vulnerability assessment</li><li>Incident response</li><li>Endpoint security</li>
         </ul>
-        <h3>Tools</h3>
-        <ul class="skill-list">
-          <li>Splunk</li>
-          <li>ServiceNow</li>
-          <li>Wireshark</li>
-          <li>Cisco Prime</li>
-          <li>NetFlow</li>
-          <li>PowerShell</li>
+        <h3 class="sub">Tools</h3>
+        <ul class="chips">
+          <li>Splunk</li><li>ServiceNow</li><li>Wireshark</li><li>Cisco Prime</li><li>NetFlow</li><li>PowerShell</li>
         </ul>
-        <h3>Systems</h3>
-        <ul class="skill-list">
-          <li>Windows Server</li>
-          <li>Linux</li>
-          <li>Active Directory</li>
+        <h3 class="sub">Systems</h3>
+        <ul class="chips">
+          <li>Windows Server</li><li>Linux</li><li>Active Directory</li>
         </ul>
-        <h3>Learning</h3>
-        <ul class="skill-list">
-          <li>Python</li>
-          <li>Bash</li>
-          <li>AWS networking</li>
-          <li>Azure networking</li>
-          <li>HTML, CSS, JavaScript</li>
+        <h3 class="sub">Learning</h3>
+        <ul class="chips learning">
+          <li>Python</li><li>Bash</li><li>AWS networking</li><li>Azure networking</li><li>HTML, CSS, JavaScript</li>
         </ul>
       </section>
 
-      <section id="certifications">
+      <section id="certifications" class="reveal">
         <h2>Certifications</h2>
-        <ul class="skill-list">
+        <ul class="chips">
           <li>Introduction to Cybersecurity</li>
           <li>Junior Cybersecurity Analyst Career Path</li>
           <li>Tata Group: Cybersecurity Analyst Job Simulation</li>
@@ -135,39 +136,43 @@
         </ul>
       </section>
 
-      <section id="projects">
+      <section id="projects" class="reveal">
         <h2>Projects</h2>
         <div class="cards">
           <article class="card">
-          <h3>Failed Login Log Analyzer</h3>
-          <p>Python tool that parses SSH logs and flags brute-force login patterns by IP address.</p>
-          <a href="https://github.com/patelkaran23/log-analyzer">View code</a>
+            <span class="tag">Security</span>
+            <h3>Failed Login Log Analyzer</h3>
+            <p>Python tool that parses SSH logs, flags brute-force login patterns by IP, and alerts when an attacker logs in successfully.</p>
+            <a href="https://github.com/patelkaran23/log-analyzer" target="_blank" rel="noopener noreferrer">View code →</a>
           </article>
           <article class="card">
+            <span class="tag">Web</span>
             <h3>Profile Page</h3>
             <p>Responsive personal page with a dark mode toggle.</p>
-            <a href="https://github.com/patelkaran23/profile-page">View code</a>
+            <a href="https://github.com/patelkaran23/profile-page" target="_blank" rel="noopener noreferrer">View code →</a>
           </article>
           <article class="card">
-            <h3>First Website</h3>
-            <p>My first HTML and CSS project.</p>
-            <a href="https://github.com/patelkaran23/my-first-website">View code</a>
-          </article>
-          <article class="card">
+            <span class="tag">JavaScript</span>
             <h3>JavaScript Practice</h3>
             <p>Exercises on variables, loops, functions and arrays.</p>
-            <a href="https://github.com/patelkaran23/js-practice">View code</a>
+            <a href="https://github.com/patelkaran23/js-practice" target="_blank" rel="noopener noreferrer">View code →</a>
+          </article>
+          <article class="card">
+            <span class="tag">Web</span>
+            <h3>First Website</h3>
+            <p>My first HTML and CSS project.</p>
+            <a href="https://github.com/patelkaran23/my-first-website" target="_blank" rel="noopener noreferrer">View code →</a>
           </article>
         </div>
       </section>
 
-      <section id="contact">
-        <h2>Contact</h2>
-        <p>Based in the United Kingdom. Open to SOC, Network Operations, Junior Network Engineer and IT Support roles.</p>
-        <p>
-          <a href="https://www.linkedin.com/in/karan-patel-575a142b0" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          · <a href="https://github.com/patelkaran23" target="_blank" rel="noopener noreferrer">GitHub</a>
-        </p>
+      <section id="contact" class="reveal contact">
+        <h2>Let's connect</h2>
+        <p>Based in the United Kingdom and open to SOC, Network Operations, Junior Network Engineer and IT Support roles.</p>
+        <div class="hero-buttons center">
+          <a class="btn primary" href="https://www.linkedin.com/in/karan-patel-575a142b0/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a class="btn ghost" href="https://github.com/patelkaran23" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
       </section>
     </main>
 
